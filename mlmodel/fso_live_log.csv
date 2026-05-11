@@ -1,0 +1,10 @@
+City,Country,Lat,Lon,Weather,Visibility_km,Attenuation_dBkm,Distance_km,Status,Modulation,Gain_dB,BeamDiv_mrad,Predicted_Q,Predicted_BER
+Unknown,,0.0,0.0,simulated haze (demo mode),8.0,0.1271,2.5,SUCCESS,OOK,0,2.0,6.5801,2.6295615049418404e-07
+Jammu,India,32.7363,74.8651,simulated haze (demo mode),8.0,0.1271,2.5,SUCCESS,OOK,0,2.0,6.5801,2.6295615049418404e-07
+Jammu,India,32.7363,74.8651,simulated haze (demo mode),8.0,0.1271,2.0,SUCCESS,OOK,0,2.0,7.8448,1.4295501003312803e-08
+Kota,,0.0,0.0,simulated haze (demo mode),8.0,0.1271,2.0,SUCCESS,OOK,0,2.0,7.8448,1.4295501003312803e-08
+kota,,0.0,0.0,simulated haze (demo mode),8.0,0.1271,2.0,SUCCESS,OOK,0,2.0,7.8448,1.4295501003312803e-08
+2.0,0.1,SUCCESS,OOK,0,2.0,7.8448,1.4295501003312803e-08
+2.0,0.1,SUCCESS,OOK,0,2.0,7.8448,1.4295501003312803e-08
+2.0,0.14,SUCCESS,DPSK,8,2.0,7.5333,2.929101626597306e-08
+3.0,0.2243,SUCCESS,OOK,0,1.0,6.0025,9.94238233618074e-07

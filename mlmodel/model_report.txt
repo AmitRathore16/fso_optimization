@@ -1,0 +1,11 @@
+Best Model: RandomForest
+R2 Score (test):       0.9956
+MAE (test):            0.3108
+RMSE (test):           0.4561
+CV R2 (full dataset):  0.9953 +/-0.0003
+
+Best Hyperparameters:
+{'n_estimators': 500, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_features': 'log2', 'max_depth': 30}
+
+Feature Order: ['Modulation_enc', 'Gain', 'BeamDiv', 'Distance', 'Attenuation']
+Train rows: 4584  |  Test rows: 1147

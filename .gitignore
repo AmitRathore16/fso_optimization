@@ -1,0 +1,25 @@
+# Environment variables (keep secrets out of git)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Model/data files (if large)
+*.pkl
+*.h5
+*.joblib
